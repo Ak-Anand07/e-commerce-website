@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>EliteWatchHub</title>
+        <link href="index/tablogo.png" rel="icon">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <style>
+            
+            .frame{min-height: 100vh; display: grid; grid-template-areas: 
+                    "header header"
+                    "nav nav"
+                    "main main"
+                    "footer footer";
+                    grid-template-columns: 300px 1fr; grid-template-rows: auto auto 1fr auto;}
+
+            .main{grid-area: main;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 10px;}  
+
+            .slider{height: 200px; width: 1250px; position: relative; overflow: hidden; }
+            .slide{width: 500%; display: flex; animation: slide 15s  infinite;  }
+            .slide img{height: 200px; width: 20%;object-fit: cover; }
+
+            @keyframes slide{
+                            0%{transform: translatex(0%);}
+                            20%{transform: translatex(0%);}
+
+                            25%{transform: translatex(-20%);}
+                            40%{transform: translatex(-20%);}
+
+                            45%{transform: translatex(-40%);}
+                            60%{transform: translatex(-40%);}
+
+                            65%{transform: translatex(-60%);}
+                            80%{transform: translatex(-60%);}
+                            
+                            85%{transform: translatex(-80%);}
+                            100%{transform: translatex(-80%);}
+                            }
+            .dot{position: absolute; bottom: 10px; left: 50%; display: flex; gap: 10px; transform: translateX(-50%); }
+            .dot span{ height: 12px; width: 12px; border-radius: 50%; background-color:white ;animation: dotanimate 15s infinite ; }
+
+            .dot span:nth-child(1){animation-delay: 0s;}
+            .dot span:nth-child(2){animation-delay: 3s;}
+            .dot span:nth-child(3){animation-delay: 6s;}
+            .dot span:nth-child(4){animation-delay: 9s;}
+            .dot span:nth-child(5){animation-delay: 12s;}
+
+            @keyframes dotanimate{
+                      0%{background-color: #F7D776;}
+                      20%{background-color: #F7D776;}
+                      21%{background-color: white;}
+                      100%{background-color: white;}
+                      }
+
+            .productV{display: flex; margin: 10px 2px 0px 2px; flex-wrap: wrap;gap: 15px; }  
+                        
+            .container1{ width: 300px; height: 420px; box-shadow: 0px 0px 5px rgb(0,0,0,0.2);}
+            .container1 h3{margin: 10px;}
+            .container2{display: flex; flex-wrap: wrap; }
+
+            .container2 .c1{ margin: 5px auto;}
+            .container1 .see{margin: 5px 10px ;font-size:14px ; color:#0A192F;}
+
+            .container1 img{height: 120px; width: auto; }
+            
+            .productH{display: flex;  margin: 15px 2px 0px 2px; flex-wrap: wrap; box-shadow: 0px 0px 5px rgb(0,0,0,0.2); }
+
+            .containerH{display: flex; align-items: center; justify-content: space-between;
+                                flex-wrap: wrap;margin: 0px 20px 0px 10px; width: 100%;height: 300px; }
+            .containerH img{height: 190px; width: auto; margin-bottom: 10px;}
+            .c1{ text-align: center; }
+            .productH h2{margin: 10px 0px 0px 15px; font-weight: 640;}
+            .c1 p,.c1 h4{margin: 0px;padding-bottom: 5px; font-size: 15px;}
+                       
+            .containerH img:hover {transform: scale(1.05); cursor: pointer;}
+            .container1 img:hover {transform: scale(1.05); cursor: pointer;}
+
+        </style>
+    </head>
+    <body>
+    <div class="frame">
+        <div class="header">
+                <img src="index/logo6.png">
+                <div class="search">
+                    <div class="searchicon"><i class="fa fa-search search-icon"></i></div> 
+                    <input type="text" placeholder="Search for watches, accessories..."> 
+                </div>
+                <div class="login">
+                  <div class="loginmenu">
+                        <a id="login" href="#"><i class="fa fa-user"></i> Login</a>
+                        <div class="drop">
+                             <a href="#"><i class="fa fa-user-plus"></i> Sign Up</a>
+                              <a href="#"><i class="fa fa-box"></i> My Orders</a>
+                              <a href="#"><i class="fa fa-heart"></i> Wishlist</a>
+                              <a href="#"><i class="fa fa-cog"></i> Settings</a>
+                              <a href="#"><i class="fa fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                  </div>  
+                    <a id="cartmenu" href="#"><i class="fa fa-shopping-cart"></i> Cart</a>
+                    <a id="elitepoint" href="#"><i class="fa-solid fa-coins"></i> Elite Points</a>
+                </div>
+                <div class="menudrop">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                        <div class="dropdown">
+                            <a href="#footer"><i class="fa fa-headset"></i> Customer Support</a>
+                            <a href="#footer"><i class="fa fa-circle-question"></i> FAQ</a>
+                            <a href="#footer"><i class="fa fa-life-ring"></i> Help Center</a>
+                            <a href="#footer"><i class="fa fa-envelope"></i> Contact Us</a>     
+                        </div>
+                </div>       
+          </div>
+        <nav class="nav">
+            <a href="index.html">Elite Hub</a>
+            <a href="collections.html">Our Premium Collections</a>
+            <a href="mens.html">Men’s Fashion</a>
+            <a href="womens.html">Women’s Fashion</a>
+            <a href="new.html">New Arrivals</a>
+            <a href="premium.html">Luxury Collection</a>
+            <a href="accessories.html">Accessories</a>
+        </nav>
+   
+        <div class="main">
+          <div class="slider">
+            <div class="slide">
+              <img src="index/x1.jpg">
+              <img src="index/xall.jpg">
+              <img src="index/xmen.jpg">
+              <img src="index/xwomen.jpg">
+              <img src="index/xsmart.jpg">
+            </div>
+
+            <div class="dot">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="productH">
+            <h2>Best Selling Products</h2>
+            <div class="containerH">
+              <div class="c1">
+                <img src="index/h1.jpg" alt="watch1">
+                <p>Apple Watches....</p>
+                <h4>From ₹59,900</h4>
+              </div>
+
+               <div class="c1">
+                <img src="index/h2.jpg" alt="watch1">
+                <p>Fossil Men Watches....</p>
+                <h4>From ₹9,995</h4>
+              </div>
+
+              <div class="c1">
+                <img src="index/h4.jpg" alt="watch1">
+                <p>Emporio Armani Watches....</p>
+                <h4>From ₹19,995</h4>
+              </div>
+
+              <div class="c1">
+                <img src="index/h5.jpg" alt="watch1">
+                <p>Fossil Women Watches....</p>
+                <h4>From ₹8,395</h4>
+              </div>
+              
+              <div class="c1">
+                <img src="index/h6.jpg" alt="watch1">
+                <p>Fossil Women Watches....</p>
+                <h4>From ₹8,395</h4>
+              </div>
+
+              <div class="c1">
+                <img src="index/h7.jpg" alt="watch1">
+                <p>Watch Accessories....</p>
+                <h4>From ₹1,349</h4>
+              </div>  
+            </div>
+          </div>
+          
+          <div class="productV">
+           
+            <div class="container1">
+              <h3>Up to 50% off | International brands</h3>
+              <div class="container2">
+
+              <div class="c1">
+                <img src="index/v11.jpg" alt="">
+                <p>Casio Men's...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/v14.jpg" alt="">
+                <p>Fastrack Men...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/h4.jpg" alt="">
+                <p>Emporio Armani...</p>
+              </div>
+              
+              <div class="c1">
+               <img src="index/v12.jpg" alt="">
+                <p>Fastrack Limitless...</p>
+              </div>   
+            </div>
+            <p class="see">See more...</p>
+            </div>
+
+            <div class="container1">
+              <h3>Categories to explore</h3>
+              <div class="container2">
+
+              <div class="c1">
+                <img src="index/v21.jpg" alt="">
+                <p>Titan Women...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/v22.jpg" alt="">
+                <p>Fossil Women...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/v23.jpg" alt="">
+                <p>Emporio Armani...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/v24.jpg" alt="">
+                <p>Tommy Hilfiger...</p>
+              </div>   
+            </div>
+            <p class="see">See more...</p>
+            </div>
+
+            <div class="container1">
+              <h3>Pick up where you left off</h3>
+              <div class="container2">
+
+              <div class="c1">
+                <img src="index/h1.jpg" alt="">
+                <p>Apple Watch...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/h4.jpg" alt="">
+                <p>Emporio Armani...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/h6.jpg" alt="">
+                <p>Emporio Armani...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/h5.jpg" alt="">
+                <p>Fossil Women...</p>
+              </div>   
+            </div>
+            <p class="see">See more...</p>
+            </div>
+
+            <div class="container1">
+              <h3>Keep shopping for</h3>
+              <div class="container2">
+
+              <div class="c1">
+                <img src="index/h7.jpg" alt="">
+                <p>Watch Accessories...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/h2.jpg" alt="">
+                <p>Fossil Men...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/h4.jpg" alt="">
+                <p>Emporio Armani...</p>
+              </div>
+
+              <div class="c1">
+                <img src="index/h1.jpg" alt="">
+                <p>Apple Watches...</p>
+              </div>   
+            </div>
+            <p class="see">See more...</p>
+            </div>
+          </div>                
+        </div>
+
+        <footer>
+            <div class="ftcont">
+
+              <div class="ftsec" id="footer">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact Us</a>
+              </div>
+
+              <div class="ftsec">
+                <h4>Customer Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Returns & Refunds</a>
+                <a href="#">Track Order</a>
+                <a href="#">Shipping Info</a>
+              </div>
+
+              <div class="ftsec">
+                <h4>Shop</h4>
+                <a href="#">Men</a>
+                <a href="#">Women</a>
+                <a href="#">Collections</a>
+                <a href="#">Accessories</a>
+              </div>
+
+              <div class="ftsec">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
+                <a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a>
+              </div>
+            </div>
+
+              <div class="ftbtm">
+              <p>© 2025 EliteWatchHub. All Rights Reserved.</p>
+              <div class="payment-icons">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-brands fa-cc-amex"></i>
+                <i class="fa-brands fa-cc-paypal"></i>
+              </div>
+        </footer>
+        </div>
+    </body>
+</html>

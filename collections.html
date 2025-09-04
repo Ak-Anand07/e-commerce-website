@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>EliteWatchHub</title>
+        <link href="index/tablogo.png" rel="icon">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="frame">
+        <div class="header">
+                <img src="index/logo6.png">
+                <div class="search">
+                    <div class="searchicon"><i class="fa fa-search search-icon"></i></div> 
+                    <input type="text" placeholder="Search for watches, accessories..."> 
+                </div>
+                <div class="login">
+                  <div class="loginmenu">
+                        <a id="login" href="#"><i class="fa fa-user"></i> Login</a>
+                        <div class="drop">
+                             <a href="#"><i class="fa fa-user-plus"></i> Sign Up</a>
+                              <a href="#"><i class="fa fa-box"></i> My Orders</a>
+                              <a href="#"><i class="fa fa-heart"></i> Wishlist</a>
+                              <a href="#"><i class="fa fa-cog"></i> Settings</a>
+                              <a href="#"><i class="fa fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                  </div>  
+                    <a id="cartmenu" href="#"><i class="fa fa-shopping-cart"></i> Cart</a>
+                    <a id="elitepoint" href="#"><i class="fa-solid fa-coins"></i> Elite Points</a>
+                </div>
+                <div class="menudrop">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                        <div class="dropdown">
+                            <a href="#footer"><i class="fa fa-headset"></i> Customer Support</a>
+                            <a href="#footer"><i class="fa fa-circle-question"></i> FAQ</a>
+                            <a href="#footer"><i class="fa fa-life-ring"></i> Help Center</a>
+                            <a href="#footer"><i class="fa fa-envelope"></i> Contact Us</a>        
+                        </div>
+                </div>     
+          </div>
+
+        <nav class="nav">
+            <a href="index.html">Elite Hub</a>
+            <a href="collections.html">Our Premium Collections</a>
+            <a href="mens.html">Men’s Fashion</a>
+            <a href="womens.html">Women’s Fashion</a>
+            <a href="new.html">New Arrivals</a>
+            <a href="premium.html">Luxury Collection</a>
+            <a href="accessories.html">Accessories</a>
+        </nav>
+   
+        <div class="sidebar">
+                <div class="filterHead">
+                    <div class="filter-title"><i class="fa-solid fa-filter"></i>Filters</div>
+                </div>
+                <div class="pricelist">
+                    <div class="Volume">
+                        <label id="pricelbl" for="price">PRICE</label>
+                        <input type="range" id="price" name="price" min="500" max="50000">
+                    </div>
+                    <div class="minmax">
+                        <select>  
+                            <option  selected>Min</option>
+                            <option value="500">₹500</option>
+                            <option value="1000">₹2000</option>
+                            <option value="2000">₹5000</option>
+                            <option value="3000">₹10000</option>
+                            <option value="4000">₹20000</option>
+                            <option value="5000">₹30000</option>
+                        </select>
+                        <p>to</p>
+                         <select>  
+                            <option value="2000" selected>₹2000</option>
+                            <option value="5000">₹5000</option>
+                            <option value="10000">₹10000</option>
+                            <option value="20000">₹20000</option>
+                            <option value="30000">₹30000</option>
+                            <option value="50000">₹50000+</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-section">
+                      <div class="filter-title">BRAND</div>
+                      <div class="searchicon"><i class="fa fa-search search-icon"></i></div>
+                        <input type="text" placeholder="Search Brand">
+                      <div class="filter-options">
+                        <label><input type="checkbox">Emporio Armani</label>
+                        <label><input type="checkbox">Fossil</label>
+                        <label><input type="checkbox">Fastrack</label>
+                        <label><input type="checkbox">Casio</label>
+                        <label><input type="checkbox">Diesel</label>
+                        <label><input type="checkbox">Tommy Hilfiger</label>
+                      </div>
+                </div>
+
+                <div class="filter-section">
+                      <div class="filter-title">DISCOUNT</div>
+                      <div class="filter-options">
+                        <label><input type="checkbox">50% or more</label>
+                        <label><input type="checkbox">30% or more</label>
+                        <label><input type="checkbox">10% or more</label>
+                      </div>
+                </div>
+
+                <div class="filter-section">
+                  <div class="filter-title">DIAL SHAPE</div>
+                  <div class="filter-options">
+                    <label><input type="checkbox">Rectangle</label>
+                    <label><input type="checkbox">Round</label>
+                    <label><input type="checkbox">Square</label>
+                  </div>
+                </div>
+                
+                <div class="filter-section">
+                  <div class="filter-title">STRAP MATERIAL</div>
+                  <div class="filter-options">
+                    <label><input type="checkbox">Metal</label>
+                    <label><input type="checkbox">Stainless Steel</label>
+                    <label><input type="checkbox">Leather</label>
+                    <label><input type="checkbox">Silicone</label> 
+                  </div>
+                </div>
+
+                <div class="filter-section">
+                  <div class="filter-title">STRAP COLOR</div>
+                  <div class="filter-options">
+                    <label><input type="checkbox">Gold</label>
+                    <label><input type="checkbox">Silver</label>
+                    <label><input type="checkbox">Black</label>
+                    <label><input type="checkbox">Grey</label> 
+                  </div>
+                </div>
+
+                <div class="filter-section">
+                  <div class="filter-title">CUSTOMER RATINGS</div>
+                  <div class="filter-options">
+                    <label><input type="checkbox">4★ & above</label>
+                    <label><input type="checkbox">3★ & above</label>
+                    <label><input type="checkbox">2★ & above</label>
+                    <label><input type="checkbox">1★ & above</label> 
+                  </div>
+                </div>
+            </div>
+
+            <div class="main">
+
+                <div class="s1">
+                <img src="collection/w8.jpg" width="150">
+                <div class="title">Casio Edifice</div>
+                <div class="content">ECB-2000DC-1ADF Black Analog-Digital Dial...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-8%</span><sup>₹</sup>27,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹34,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w9.jpg" width="150">
+                <div class="title">Fastrack</div>
+                <div class="content">Thor Quartz Multifunction Two-Toned Black and  Red Dial...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-8%</span><sup>₹</sup>14,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹19,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+                <div class="s1">
+                <img src="collection/w1.jpg" width="150">
+                <div class="title">Emporio Armani</div>
+                <div class="content">Analog Blue Dial Men's Watch-AR11681...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-8%</span><sup>₹</sup>27,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹34,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w2.jpg" >
+               <div class="title">Emporio Armani</div>
+                <div class="content">Analog Gray Dial Men's Ceramic Watch-Ar70010...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-11%</span><sup>₹</sup>27,997</div>
+                  <div class="oldmrp">M.R.P.:<span>₹39,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w3.jpg" >
+               <div class="title">Fossil</div>
+                <div class="content">Nate Chronograph Analog Black Dial Grey Band Men's Watch...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-11%</span><sup>₹</sup>15,994</div>
+                  <div class="oldmrp">M.R.P.:<span>₹19,990</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w4.jpg" >
+                <div class="title">Fossil</div>
+                <div class="content">Men Leather Townsman Analog Black Dial Watch...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-5%</span><sup>₹</sup>19,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹24,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>
+            </div>
+
+            <div class="s1">
+                <img src="collection/w5.jpg">
+                <div class="title">Fossil</div>
+                <div class="content">Men Stainless Steel Bannon Analog Green Dial...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-6%</span><sup>₹</sup>15,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹19,900</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>
+            </div>
+
+            <div class="s1">
+                <img src="collection/w6.jpg" >
+                <div class="title">Casio</div>
+                <div class="content">Edifice ECB-900DB-1ADR Black & Red Analog-Digital Silver...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-6%</span><sup>₹</sup>15,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹19,900</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>
+            </div>
+
+            <div class="s1">
+                <img src="collection/w7.jpg">
+                <div class="title">Diesel</div>
+                <div class="content">Stainless Steel Spiked Analog Silver Dial Watch-Dz4629...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-10%</span><sup>₹</sup>24,495</div>
+                  <div class="oldmrp">M.R.P.:<span>₹31,490</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>
+            </div>
+
+            <div class="s1">
+                <img src="collection/w8.jpg" width="150">
+                <div class="title">Casio Edifice</div>
+                <div class="content">ECB-2000DC-1ADF Black Analog-Digital Dial...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-8%</span><sup>₹</sup>27,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹34,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w9.jpg" width="150">
+                <div class="title">Fastrack</div>
+                <div class="content">Thor Quartz Multifunction Two-Toned Black and  Red Dial...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-8%</span><sup>₹</sup>14,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹19,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w1.jpg" width="150">
+                <div class="title">Emporio Armani</div>
+                <div class="content">Analog Blue Dial Men's Watch-AR11681...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-8%</span><sup>₹</sup>27,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹34,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w2.jpg" >
+               <div class="title">Emporio Armani</div>
+                <div class="content">Analog Gray Dial Men's Ceramic Watch-Ar70010...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-11%</span><sup>₹</sup>27,997</div>
+                  <div class="oldmrp">M.R.P.:<span>₹39,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w3.jpg" >
+               <div class="title">Fossil</div>
+                <div class="content">Nate Chronograph Analog Black Dial Grey Band Men's Watch...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-11%</span><sup>₹</sup>15,994</div>
+                  <div class="oldmrp">M.R.P.:<span>₹19,990</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="collection/w4.jpg" >
+                <div class="title">Fossil</div>
+                <div class="content">Men Leather Townsman Analog Black Dial Watch...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-5%</span><sup>₹</sup>19,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹24,995</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>
+            </div>
+
+            <div class="s1">
+                <img src="collection/w5.jpg">
+                <div class="title">Fossil</div>
+                <div class="content">Men Stainless Steel Bannon Analog Green Dial...</div>
+                <div class="mprice">
+                  <div class="mrp"><span>-6%</span><sup>₹</sup>15,995</div>
+                  <div class="oldmrp">M.R.P.:<span>₹19,900</span></div>
+                </div>
+                <div class="btn">  
+                  <button id="cart"><i class="fa fa-shopping-cart"></i> ADD CART</button>   
+                  <button id="buy"><i class="fa fa-bolt"></i>BUY NOW</button>          
+                </div>
+            </div>
+          </div>
+            
+              <footer>
+                <div class="ftcont">
+
+                  <div class="ftsec" id="footer">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact Us</a>
+                  </div>
+
+                  <div class="ftsec">
+                    <h4>Customer Support</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Returns & Refunds</a>
+                    <a href="#">Track Order</a>
+                    <a href="#">Shipping Info</a>
+                  </div>
+
+                  <div class="ftsec">
+                    <h4>Shop</h4>
+                    <a href="#">Men</a>
+                    <a href="#">Women</a>
+                    <a href="#">Collections</a>
+                    <a href="#">Accessories</a>
+                  </div>
+
+                  <div class="ftsec">
+                    <h4>Follow Us</h4>
+                    <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a>
+                  </div>
+                </div>
+
+                  <div class="ftbtm">
+                  <p>© 2025 EliteWatchHub. All Rights Reserved.</p>
+                  <div class="payment-icons">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-amex"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                  </div>
+              </footer>
+            </div>
+        </div>
+    </body>
+</html>

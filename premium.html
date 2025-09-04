@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>EliteWatchHub</title>
+        <link href="index/tablogo.png" rel="icon">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <style>
+            .frame{min-height: 100vh; display: grid; grid-template-areas: 
+                    "header header"
+                    "nav nav"
+                    "main main"
+                    "footer footer";
+                    grid-template-columns: 300px 1fr; grid-template-rows: auto auto 1fr auto;}
+
+            .main{grid-area: main;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; display: flex;
+                    flex-wrap: wrap; margin-top: 10px; box-shadow: 0px 0px 10px rgb(0,0,0,0.2); 
+                    justify-content: center; background-color: #eee;} 
+            .maintitle{display: block; width: 100%; padding: 5px;text-align: center; font-size: 30px; 
+                          font-weight: bold; color: #1c2b4a;  margin: -10px 10px;  }           
+            .s1{height: 420px; width: 300px; margin: 10px 8px; display: flex; flex-direction: column;
+                  background-color: white;box-shadow: 0px 4px 12px rgb(0,0,0,0.2); overflow: hidden;}
+
+            .s1:last-child{margin-bottom: 10px;}
+            .s1 img{height: 250px; width:100%; object-fit: cover;border-bottom: 1px solid #eee; }
+            .s1:hover{box-shadow: 0px 0px 10px rgb(0,0,0,0.2); transition: 0.2s ease; transform: translateY(-6px)}
+            .price{margin: 10px 0px 0px 10px; font-size:22px; font-weight: bold ; color: green;}
+            .s1 .title{font-size: medium; font-weight: bold; text-align: left; margin: 5px 0px 0px 10px;}
+            .s1 .content{ margin: 5px 0px 0px 10px; color: #333; text-align: left;font-weight: 450; 
+                            font-size: 14px; flex: 1;}
+
+            .btn{display: flex ;gap: 5px; justify-content: left; margin: 10px 0px 20px 10px;}
+            #book{background: #0A192F; padding: 10px 10px;border: none;color: #fff;font-size: small; 
+                  font-weight: bold; cursor: pointer;}
+            #info{background: #f1f1f1;  padding: 10px 10px;border: none;color: #333;font-size: small; 
+                  font-weight: bold; cursor: pointer; }
+            #book:hover{background: #1c2b4a;transform: scale(1.01);} 
+            #info:hover { background: #ddd;transform: scale(1.01);}
+
+        </style>
+    </head>
+    <body>
+    <div class="frame">
+        <div class="header">
+                <img src="index/logo6.png">
+                <div class="search">
+                    <div class="searchicon"><i class="fa fa-search search-icon"></i></div> 
+                    <input type="text" placeholder="Search for watches, accessories..."> 
+                </div>
+                <div class="login">
+                  <div class="loginmenu">
+                        <a id="login" href="#"><i class="fa fa-user"></i> Login</a>
+                        <div class="drop">
+                             <a href="#"><i class="fa fa-user-plus"></i> Sign Up</a>
+                              <a href="#"><i class="fa fa-box"></i> My Orders</a>
+                              <a href="#"><i class="fa fa-heart"></i> Wishlist</a>
+                              <a href="#"><i class="fa fa-cog"></i> Settings</a>
+                              <a href="#"><i class="fa fa-sign-out-alt"></i> Logout</a>                
+                        </div>
+                </div>     
+                    <a id="cartmenu" href="#"><i class="fa fa-shopping-cart"></i> Cart</a>
+                    <a id="elitepoint" href="#"><i class="fa-solid fa-coins"></i> Elite Points</a>
+                </div>
+                <div class="menudrop">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                        <div class="dropdown">
+                            <a href="#footer"><i class="fa fa-headset"></i> Customer Support</a>
+                            <a href="#footer"><i class="fa fa-circle-question"></i> FAQ</a>
+                            <a href="#footer"><i class="fa fa-life-ring"></i> Help Center</a>
+                            <a href="#footer"><i class="fa fa-envelope"></i> Contact Us</a>                      
+                        </div>
+                </div>        
+        </div>
+        <nav class="nav">
+            <a href="index.html">Elite Hub</a>
+            <a href="collections.html">Our Premium Collections</a>
+            <a href="mens.html">Men’s Fashion</a>
+            <a href="womens.html">Women’s Fashion</a>
+            <a href="new.html">New Arrivals</a>
+            <a href="premium.html">Luxury Collection</a>
+            <a href="accessories.html">Accessories</a>
+        </nav>
+
+            <div class="main">
+              <div class="maintitle">Rolex Watches</div>
+                <div class="s1">
+                <img src="luxury/l1.avif">
+                <div class="title">Rolex Datejust</div>
+                <div class="content">A classic timepiece that transcends fashion. Featuring Oystersteel and yellow gold...</div>
+                <div class="price">₹8,50,000</div>   
+                <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div>
+            </div>
+
+            <div class="s1">
+                <img src="luxury/l2.avif">
+                <div class="title">Rolex Day-Date</div>
+                <div class="content">Known as the "President's Watch", made of 18 ct yellow gold with an iconic design.</div>
+                <div class="price">₹25,00,000</div>
+                 <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div> 
+            </div>
+
+            <div class="s1">
+                <img src="luxury/l3.avif">
+                <div class="title">Rolex Submariner</div>
+                <div class="content">An iconic diver’s watch with Oystersteel and a Cerachrom bezel insert in black ceramic.</div>
+                <div class="price">₹9,50,000</div>
+                 <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="luxury/l4.avif">
+                <div class="title">Rolex GMT-Master II</div>
+                <div class="content">Crafted for world travelers with dual time-zone display. Features Jubilee bracelet.</div>
+                <div class="price">₹12,00,000</div>
+                 <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="luxury/l5.avif" alt="Rolex Daytona" class="watch-image">
+                <div class="title">Rolex Cosmograph Daytona</div>
+                <div class="content">The ultimate racing chronograph, combining precision and performance with Oystersteel.</div>
+                <div class="price">₹14,50,000</div>
+                 <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="luxury/l1.avif">
+                <div class="title">Rolex Datejust</div>
+                <div class="content">A classic timepiece that transcends fashion. Featuring Oystersteel and yellow gold...</div>
+                <div class="price">₹8,50,000</div>              
+                 <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="luxury/l2.avif">
+                <div class="title">Rolex Day-Date</div>
+                <div class="content">Known as the "President's Watch", made of 18 ct yellow gold with an iconic design.</div>
+                <div class="price">₹25,00,000</div>
+                 <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div>  
+            </div>
+
+            <div class="s1">
+                <img src="luxury/l3.avif">
+                <div class="title">Rolex Submariner</div>
+                <div class="content">An iconic diver’s watch with Oystersteel and a Cerachrom bezel insert in black ceramic.</div>
+                <div class="price">₹9,50,000</div>
+                 <div class="btn">  
+                  <button id="book"><i class="fa fa-calendar-check"></i> BOOK NOW</button>   
+                  <button id="info"><i class="fa fa-info-circle"></i> MORE INFO</button>          
+                </div>  
+            </div>
+          </div>
+            
+          <footer>
+            <div class="ftcont">
+
+              <div class="ftsec" id="footer">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact Us</a>
+              </div>
+
+              <div class="ftsec">
+                <h4>Customer Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Returns & Refunds</a>
+                <a href="#">Track Order</a>
+                <a href="#">Shipping Info</a>
+              </div>
+
+              <div class="ftsec">
+                <h4>Shop</h4>
+                <a href="#">Men</a>
+                <a href="#">Women</a>
+                <a href="#">Collections</a>
+                <a href="#">Accessories</a>
+              </div>
+
+              <div class="ftsec">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
+                <a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a>
+              </div>
+            </div>
+
+              <div class="ftbtm">
+              <p>© 2025 EliteWatchHub. All Rights Reserved.</p>
+              <div class="payment-icons">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-brands fa-cc-amex"></i>
+                <i class="fa-brands fa-cc-paypal"></i>
+              </div>
+          </footer>
+          </div>
+        </div>
+    </body>
+</html>
